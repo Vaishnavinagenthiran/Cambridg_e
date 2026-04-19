@@ -1,7 +1,6 @@
 name: cambridge
 description: "A new Flutter project."
 publish_to: 'none'
-
 version: 1.0.0+1
 
 environment:
@@ -11,13 +10,11 @@ dependencies:
   flutter:
     sdk: flutter
 
-  # Firebase Suite
+  # --- These must be aligned exactly like this ---
   firebase_core: ^2.32.0
   firebase_auth: ^4.17.8
   cloud_firestore: ^4.15.4
   firebase_storage: ^11.6.0
-
-  # Utilities
   image_picker: ^1.0.7
   cupertino_icons: ^1.0.8
 

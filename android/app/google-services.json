@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249104016464",
+    "project_id": "cambridge-22c91",
+    "storage_bucket": "cambridge-22c91.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249104016464:android:c0aba4b73aefd52f7fdd55",
+        "android_client_info": {
+          "package_name": "com.example.cambridge"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBI3GiWSFJSDFK5luyX1s49n_6_Jzn83Uk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
