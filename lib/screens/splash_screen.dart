@@ -1,6 +1,6 @@
-import 'package:flutter/material.dart';
 import 'dart:async';
-import 'login_screen.dart';
+import 'package:flutter/material.dart';
+import 'login_screen.dart'; // Import your login screen file here
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});
@@ -10,17 +10,14 @@ class SplashScreen extends StatefulWidget {
 }
 
 class _SplashScreenState extends State<SplashScreen> {
-
   @override
   void initState() {
     super.initState();
-
+    // Timer to navigate after 3 seconds
     Timer(const Duration(seconds: 3), () {
       Navigator.pushReplacement(
         context,
-        MaterialPageRoute(
-          builder: (context) => const LoginScreen(),
-        ),
+        MaterialPageRoute(builder: (context) => const LoginScreen()),
       );
     });
   }
@@ -28,57 +25,26 @@ class _SplashScreenState extends State<SplashScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      body: Container(
-        decoration: const BoxDecoration(
-          gradient: LinearGradient(
-            colors: [
-              Color(0xFF3A7BD5),
-              Color(0xFF00D2FF),
-            ],
-            begin: Alignment.topLeft,
-            end: Alignment.bottomRight,
-          ),
-        ),
-
-        child: const Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            children: [
-
-              Icon(
-                Icons.school,
-                size: 90,
+      backgroundColor: const Color(0xFF003366), // KEC Deep Blue
+      body: Center(
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Text(
+              'CAMBRIDGE',
+              style: TextStyle(
+                fontSize: 32,
+                fontWeight: FontWeight.bold,
                 color: Colors.white,
+                letterSpacing: 4,
               ),
-
-              SizedBox(height: 20),
-
-              Text(
-                "CamBridge",
-                style: TextStyle(
-                  fontSize: 34,
-                  fontWeight: FontWeight.bold,
-                  color: Colors.white,
-                ),
-              ),
-
-              SizedBox(height: 10),
-
-              Text(
-                "Connecting Campus Opportunities",
-                style: TextStyle(
-                  fontSize: 16,
-                  color: Colors.white70,
-                ),
-              ),
-
-              SizedBox(height: 40),
-
-              CircularProgressIndicator(
-                color: Colors.white,
-              ),
-            ],
-          ),
+            ),
+            const SizedBox(height: 20),
+            // Optional: A small loading indicator
+            const CircularProgressIndicator(
+              valueColor: AlwaysStoppedAnimation<Color>(Colors.white),
+            ),
+          ],
         ),
       ),
     );

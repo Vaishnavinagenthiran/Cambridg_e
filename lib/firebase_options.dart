@@ -17,17 +17,11 @@ import 'package:flutter/foundation.dart'
 class DefaultFirebaseOptions {
   static FirebaseOptions get currentPlatform {
     if (kIsWeb) {
-      throw UnsupportedError(
-        'DefaultFirebaseOptions have not been configured for web - '
-        'you can reconfigure this by running the FlutterFire CLI again.',
-      );
+      return web;
     }
     switch (defaultTargetPlatform) {
       case TargetPlatform.android:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for android - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return android;
       case TargetPlatform.iOS:
         return ios;
       case TargetPlatform.macOS:
@@ -72,4 +66,22 @@ class DefaultFirebaseOptions {
     authDomain: 'cambridge-22c91.firebaseapp.com',
     storageBucket: 'cambridge-22c91.firebasestorage.app',
   );
+
+  static const FirebaseOptions web = FirebaseOptions(
+    apiKey: 'AIzaSyCL0gHCW3Vbu-tOMzzu1hWqlSOx4D1y8-4',
+    appId: '1:249104016464:web:193f1e721fdf76917fdd55',
+    messagingSenderId: '249104016464',
+    projectId: 'cambridge-22c91',
+    authDomain: 'cambridge-22c91.firebaseapp.com',
+    storageBucket: 'cambridge-22c91.firebasestorage.app',
+  );
+
+  static const FirebaseOptions android = FirebaseOptions(
+    apiKey: 'AIzaSyBI3GiWSFJSDFK5luyX1s49n_6_Jzn83Uk',
+    appId: '1:249104016464:android:c0aba4b73aefd52f7fdd55',
+    messagingSenderId: '249104016464',
+    projectId: 'cambridge-22c91',
+    storageBucket: 'cambridge-22c91.firebasestorage.app',
+  );
+
 }
